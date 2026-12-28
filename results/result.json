@@ -1,0 +1,17 @@
+{
+ "name": "uab_mme",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "target test accuracy (Crop36-C)",
+ "value": 0.8003,
+ "chance": 0.7062,
+ "first10_loss": 0.82417,
+ "last10_loss": 0.0546,
+ "gpu_h": 0.011,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:37",
+ "notes": "MME (Saito et al. 2019): cosine classifier (T 0.05) on the shared features; CE on source + labelled target; minimax entropy on unlabelled target crops (classifier maximises, features minimise via gradient reversal, lambda 0.1); 3 labelled target crops per class (108), 4000 steps; logged loss = CE - 0.1 H; seed 777"
+}
